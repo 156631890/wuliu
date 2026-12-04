@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-04",
+  "reviewMode": "automated",
+  "publicationAuthority": "用户持续授权全部自有站自动审稿、修正和上线。",
+  "baseCommit": "e8900b890df397559e1949cb4ee5df206460d8ed",
+  "rollbackDeployment": "dpl_4vk8ec6DsVYJSVYuMBh87ByeYj7E",
+  "articles": [
+    {
+      "url": "https://www.fugiaexpress.com/insights/mixed-carton-cbm-quote/",
+      "title": "混合箱型询价：体积、毛重与装箱资料怎么整理",
+      "changeType": "substantive_update",
+      "languageVariant": false,
+      "reviewMode": "automated",
+      "stage": "prepublication_passed",
+      "checks": {
+        "readerTaskAndUsefulness": "逐篇核对来源与最终全文，保持原主题；新增可执行的步骤、对照或边界。",
+        "factsAndUnits": "重要主张对应现站/官方来源；新算例标明假设并复算，未补造规格或测试。",
+        "scopeAndDuplication": "与现文及直接相关页对照，不以仅改日期计数；译文合计一个主题。",
+        "finalPage": "最终HTML、canonical、索引指令、schema、日期、内链与桌面/手机/NoJS通过。",
+        "businessPath": "原业务入口可达；未发真实询盘、邮件、付款或AI调用。"
+      },
+      "sourceReview": {
+        "id": "www.fugiaexpress.com::mixed-carton-cbm-quote",
+        "domain": "www.fugiaexpress.com",
+        "url": "https://www.fugiaexpress.com/insights/mixed-carton-cbm-quote/",
+        "current_title": "混合箱型询价：体积、毛重与装箱资料怎么整理",
+        "source_file": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\insights\\mixed-carton-cbm-quote\\index.html",
+        "operation": "append_substantive_sections_to_existing_article",
+        "insertion_anchor": "中文<h2>资料依据与限制</h2>之前；英文<h2>Basis and limits</h2>之前。中英源文件见translated_source_files。",
+        "format": "HTML sections",
+        "metadata_action": "保留现有title/description/intro；仅扩充现有主题。",
+        "date_changes": "四页均内嵌JSON-LD datePublished=2026-11-20/dateModified=2026-11-27及可见更新文本；同步dateModified和根sitemap相应lastmod，保留datePublished。",
+        "checks": [
+          "无现成build/check命令；修改后解析四页最终HTML/JSON-LD与根sitemap，校验canonical/hreflang、同源内链、title/description、正文与日期",
+          "python -m http.server 4173 --bind 127.0.0.1 --directory ."
+        ],
+        "source_basis": [
+          "现有页面的几何体积、包装变更及报价范围说明；所有新增数字均标注假设并可复算。"
+        ],
+        "implementation_notes": [
+          "英文源文件在en/insights/mixed-carton-cbm-quote/index.html；中英首次发布日期保持11/20。"
+        ],
+        "content_by_language": {
+          "zh": "<h2>把运输包装与内装箱分成两层记录</h2><p>如果货物最终以托盘或木箱交运，应另外记录最外层运输包装的编号、件数、实测外尺寸与毛重，并列明其中包含的纸箱。内箱表用于追踪货物分配，最外层表描述拟交运的包装状态。不要把同一托盘的外包络体积与它内部纸箱的体积相加，当成新增的一票体积。</p><p>以下只是假设的几何核对：八只纸箱，每箱60×40×30厘米，纸箱体积合计为8×0.60×0.40×0.30＝0.576立方米。装托后，假设实测整托外尺寸为120×80×75厘米，最外层包络为1.20×0.80×0.75＝0.720立方米。如果这一托就是全部拟交运货物，应提供“1托，内含8箱”及这两层资料，不能写成0.576＋0.720＝1.296立方米的新增体积。0.720立方米也不自动成为某个渠道的计费数量。</p><h2>让报价方知道它接收的是哪一种包装状态</h2><p>在资料表中加入“包装层级、上级包装编号、内含箱号、是否属于本次交运范围”四项。假如另有两箱散货，单独列出它们的编号和实测尺寸，避免它们既出现在托盘明细里，又被当作散箱重复申报。照片应能对应同一包装编号与测量状态。</p><p>请服务方确认按散箱还是整托接货、是否需要拆托或重新包装，以及报价采用哪组测量资料。改包装后重新确认最外层尺寸与毛重；不能只在原纸箱总重上加一个未经核实的托盘重量。本文的层级表帮助整理输入，不规定承运方的测量、堆叠、取整或最低收费规则。</p>",
+          "en": "<h2>Separate the outer shipping package from the cartons inside it</h2><p>If the goods will be handed over on a pallet or inside a crate, make a separate record for that outer package: identifier, package count, measured external dimensions and gross weight. List the cartons it contains. The inner-carton table traces the goods; the outer-package table describes the proposed handover configuration. Do not add a pallet's external volume to the volume of the same cartons inside it as though both were additional cargo.</p><p>Here is a fictional geometry check. Eight cartons, each 60 × 40 × 30 cm, have a combined carton volume of 8 × 0.60 × 0.40 × 0.30 = 0.576 m³. Suppose the measured outer dimensions after palletising are 120 × 80 × 75 cm. That outer envelope is 1.20 × 0.80 × 0.75 = 0.720 m³. If this pallet is the entire proposed handover, report “one pallet containing eight cartons” with both levels of detail. Do not report 0.576 + 0.720 = 1.296 m³ as additional physical volume. The 0.720 m³ figure does not automatically establish any service's billable quantity.</p><h2>Identify the packaging configuration the quotation covers</h2><p>Add packaging level, parent-package identifier, contained carton numbers and inclusion in this handover to the record. If two more cartons will travel loose, list their identifiers and measured dimensions separately. Make sure they are not also included in the pallet's contents. Link photographs to the same package identifier and measurement state.</p><p>Ask the service provider whether it will receive loose cartons or the completed pallet, whether unpacking or repacking is needed, and which measurements the quotation uses. After repacking, reconfirm the outer dimensions and gross weight. Do not simply add an unverified pallet weight to the old carton total. This record organises quotation inputs; it does not prescribe the carrier's measurement, stacking, rounding or minimum-charge rules.</p>"
+        },
+        "draft_status": "complete_increment_ready_for_automated_review",
+        "translated_source_files": {
+          "zh": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\insights\\mixed-carton-cbm-quote\\index.html",
+          "en": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\en\\insights\\mixed-carton-cbm-quote\\index.html"
+        },
+        "observed_final_headings": {
+          "zh": [
+            "让改报价的人看清哪些字段变了",
+            "资料依据与限制",
+            "\n\n            下一程，让富嘉与您同行。\n\n          "
+          ],
+          "en": [
+            "Ask for a revised quote with the changed fields visible",
+            "Basis and limits",
+            "Your next shipment starts here."
+          ]
+        },
+        "target_modified_date": "2026-12-04",
+        "source_sha256_at_draft_check": "060b96ad493efbe264217cef69d5e12fc0a691843ef991e8a30eafdedfba6cee"
+      },
+      "sources": [],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\www.fugiaexpress.com-insights-mixed-carton-cbm-quote-local.html",
+      "sha256": "3e2734572db67920bc057e378ead7846ff747a6e44df2b7613c3ac3327028873",
+      "technicalEvidence": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\pending-local.json"
+    },
+    {
+      "url": "https://www.fugiaexpress.com/insights/cargo-ready-cutoff-confirmation/",
+      "title": "货好日期与截单截货：按事件确认出运计划",
+      "changeType": "substantive_update",
+      "languageVariant": false,
+      "reviewMode": "automated",
+      "stage": "prepublication_passed",
+      "checks": {
+        "readerTaskAndUsefulness": "逐篇核对来源与最终全文，保持原主题；新增可执行的步骤、对照或边界。",
+        "factsAndUnits": "重要主张对应现站/官方来源；新算例标明假设并复算，未补造规格或测试。",
+        "scopeAndDuplication": "与现文及直接相关页对照，不以仅改日期计数；译文合计一个主题。",
+        "finalPage": "最终HTML、canonical、索引指令、schema、日期、内链与桌面/手机/NoJS通过。",
+        "businessPath": "原业务入口可达；未发真实询盘、邮件、付款或AI调用。"
+      },
+      "sourceReview": {
+        "id": "www.fugiaexpress.com::cargo-ready-cutoff-confirmation",
+        "domain": "www.fugiaexpress.com",
+        "url": "https://www.fugiaexpress.com/insights/cargo-ready-cutoff-confirmation/",
+        "current_title": "货好日期与截单截货：按事件确认出运计划",
+        "source_file": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\insights\\cargo-ready-cutoff-confirmation\\index.html",
+        "operation": "append_substantive_sections_to_existing_article",
+        "insertion_anchor": "中文<h2>资料依据与限制</h2>之前；英文<h2>Basis and limits</h2>之前。中英源文件见translated_source_files。",
+        "format": "HTML sections",
+        "metadata_action": "保留现有title/description/intro；仅扩充现有主题。",
+        "date_changes": "四页均内嵌JSON-LD datePublished=2026-11-20/dateModified=2026-11-27及可见更新文本；同步dateModified和根sitemap相应lastmod，保留datePublished。",
+        "checks": [
+          "无现成build/check命令；修改后解析四页最终HTML/JSON-LD与根sitemap，校验canonical/hreflang、同源内链、title/description、正文与日期",
+          "python -m http.server 4173 --bind 127.0.0.1 --directory ."
+        ],
+        "source_basis": [
+          "现有页面的分事件确认方法；新增十箱拆六/四为纯假设，未增加物流服务条件。"
+        ],
+        "implementation_notes": [
+          "英文源文件在en/insights/cargo-ready-cutoff-confirmation/index.html。"
+        ],
+        "content_by_language": {
+          "zh": "<h2>一张订单拆成两批时，给每批独立的事件编号</h2><p>同一订单中的货物不一定同时备好，也不一定从同一地点交出。把订单参考号与本次涉及的箱号、数量和放货地点一起记录。整单的“货好”状态不能覆盖尚未完成包装的另一批；第一批已经提走，也不能作为第二批已经交接的依据。</p><p>例如，假设订单共有十箱，A批六箱已经完成包装，B批四箱仍待检查。分别建立A批和B批的准备、放货及提货事件。A批“包装完成”只关闭六箱的这一项条件，不能关闭全单的提货事件。如果后来把两箱从B批移入A批，应先更新箱号归属与数量，再向相关服务方确认新的安排。这里没有真实班次、接货承诺或保证时效。</p><h2>区分只有日期的估计与可以执行的时间窗口</h2><p>“星期五货好”只有日期信息时，不要自行补成星期五00:00，也不要理解为全天随时可提。继续确认具体地点、当地时区、放货联系人、可交接时间窗口以及尚未满足的条件。如果对方只能给预计日期，就保持“预计日期，时间待确认”，并写下下一次核对时间。</p><p>一份可用的交接记录至少包含：批次与箱号、当前状态、计划窗口及其时区、已满足和未满足的条件、负责确认的一方、最新依据、下一步动作。转发给另一位同事时，同时列出他需要取得的确认；“我已经交接”不等于承运或仓库一方已经接受安排。获得新的书面答复后更新对应事件，保留原计划以解释变化。</p>",
+          "en": "<h2>Give each partial lot its own event identifiers</h2><p>Goods on one purchase order may become ready at different times or leave different locations. Record the order reference together with the carton identifiers, quantity and release location for each lot. A ready status for the order must not silently cover another lot that is still being packed. Collection of the first lot is not evidence that the second lot has been handed over.</p><p>For a fictional example, assume an order contains ten cartons. Lot A has six packed cartons; lot B has four awaiting an inspection step. Create separate readiness, release and collection events for A and B. Completing A's packing closes that condition for six cartons, not the collection event for the whole order. If two cartons are later moved from B into A, update the carton assignment and quantities before reconfirming the revised arrangement with the responsible service provider. This example describes no actual departure, acceptance commitment or guaranteed transit time.</p><h2>Keep a date-only estimate separate from an executable time window</h2><p>If “ready on Friday” is all that has been supplied, do not turn it into Friday at 00:00 or assume collection is possible throughout the day. Confirm the location, local time zone, authorised release contact, handover window and any remaining conditions. When only an estimated date is available, retain “estimated date; time unconfirmed” and record the next check.</p><p>A usable handover record includes the lot and carton identifiers, current state, planned window and time zone, completed and outstanding conditions, responsible confirming party, latest evidence and next action. When passing it to a colleague, identify the confirmation that colleague still needs to obtain. An internal handover does not mean the warehouse or transport provider has accepted the arrangement. Update the relevant event when the written response arrives and retain the original plan to explain the change.</p>"
+        },
+        "draft_status": "complete_increment_ready_for_automated_review",
+        "translated_source_files": {
+          "zh": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\insights\\cargo-ready-cutoff-confirmation\\index.html",
+          "en": "E:\\CodexWork\\weekly-seo-20261204\\www.fugiaexpress.com\\en\\insights\\cargo-ready-cutoff-confirmation\\index.html"
+        },
+        "observed_final_headings": {
+          "zh": [
+            "关闭一个事件，不等于后续事件也完成",
+            "资料依据与限制",
+            "\n\n            下一程，让富嘉与您同行。\n\n          "
+          ],
+          "en": [
+            "Close an event without claiming the next one happened",
+            "Basis and limits",
+            "Your next shipment starts here."
+          ]
+        },
+        "target_modified_date": "2026-12-04",
+        "source_sha256_at_draft_check": "bf01f3a315f634db8548033d9b16c0d093313e953b59c0d1f90a678bbaef0da6"
+      },
+      "sources": [],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\www.fugiaexpress.com-insights-cargo-ready-cutoff-confirmation-local.html",
+      "sha256": "2a2ad9c8e544d3dfe3b6cd3350559b76e588fb1b026ba843af0bc5a3066b7c57",
+      "technicalEvidence": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\pending-local.json"
+    },
+    {
+      "url": "https://www.fugiaexpress.com/en/insights/mixed-carton-cbm-quote/",
+      "title": "Mixed-carton CBM: prepare dimensions and gross weight for a freight quote",
+      "changeType": "substantive_update",
+      "languageVariant": true,
+      "reviewMode": "automated",
+      "stage": "prepublication_passed",
+      "checks": {
+        "readerTaskAndUsefulness": "逐篇核对来源与最终全文，保持原主题；新增可执行的步骤、对照或边界。",
+        "factsAndUnits": "重要主张对应现站/官方来源；新算例标明假设并复算，未补造规格或测试。",
+        "scopeAndDuplication": "与现文及直接相关页对照，不以仅改日期计数；译文合计一个主题。",
+        "finalPage": "最终HTML、canonical、索引指令、schema、日期、内链与桌面/手机/NoJS通过。",
+        "businessPath": "原业务入口可达；未发真实询盘、邮件、付款或AI调用。"
+      },
+      "sourceReview": null,
+      "sources": [],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\www.fugiaexpress.com-en-insights-mixed-carton-cbm-quote-local.html",
+      "sha256": "a3551370b031336f7f07854159f8038aaed0439e53d055165795e70cce6cc1f0",
+      "technicalEvidence": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\pending-local.json"
+    },
+    {
+      "url": "https://www.fugiaexpress.com/en/insights/cargo-ready-cutoff-confirmation/",
+      "title": "Cargo-ready dates and cutoffs: confirm the shipping plan by event",
+      "changeType": "substantive_update",
+      "languageVariant": true,
+      "reviewMode": "automated",
+      "stage": "prepublication_passed",
+      "checks": {
+        "readerTaskAndUsefulness": "逐篇核对来源与最终全文，保持原主题；新增可执行的步骤、对照或边界。",
+        "factsAndUnits": "重要主张对应现站/官方来源；新算例标明假设并复算，未补造规格或测试。",
+        "scopeAndDuplication": "与现文及直接相关页对照，不以仅改日期计数；译文合计一个主题。",
+        "finalPage": "最终HTML、canonical、索引指令、schema、日期、内链与桌面/手机/NoJS通过。",
+        "businessPath": "原业务入口可达；未发真实询盘、邮件、付款或AI调用。"
+      },
+      "sourceReview": null,
+      "sources": [],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\www.fugiaexpress.com-en-insights-cargo-ready-cutoff-confirmation-local.html",
+      "sha256": "bd7bae1ed59b2a8eaef3ce813dbdb4bf5d6eafb90a341823d0b73619be9fd99d",
+      "technicalEvidence": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\pending-local.json"
+    }
+  ],
+  "validationNotes": "纯静态四页中英更新。几何体积0.576、0.720与不重复相加的范围已复算。按批次和真实窗口记录，不承诺航期或统一计费。",
+  "sourceHashes": {
+    "insights/mixed-carton-cbm-quote/index.html": "3e2734572db67920bc057e378ead7846ff747a6e44df2b7613c3ac3327028873",
+    "sitemap.xml": "ca4d1bb0422d670ca5fd0af2ce92e7950e9ce20470eaabccdf5741ca60eea0b5",
+    "en/insights/mixed-carton-cbm-quote/index.html": "a3551370b031336f7f07854159f8038aaed0439e53d055165795e70cce6cc1f0",
+    "insights/cargo-ready-cutoff-confirmation/index.html": "2a2ad9c8e544d3dfe3b6cd3350559b76e588fb1b026ba843af0bc5a3066b7c57",
+    "en/insights/cargo-ready-cutoff-confirmation/index.html": "bd7bae1ed59b2a8eaef3ce813dbdb4bf5d6eafb90a341823d0b73619be9fd99d"
+  }
+}
