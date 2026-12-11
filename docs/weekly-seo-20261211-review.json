@@ -1,0 +1,620 @@
+{
+  "reviewMode": "automated",
+  "publicationAuthority": "User standing authorization for all confirmed owned sites; automated review and publication. No human approval is represented.",
+  "articleReviewEvidence": [
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\draft-verification.json",
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\HANDOFF.md",
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\chinese-tools-research\\research-validation.json"
+  ],
+  "finalPageChecks": "Final HTML, metadata, schema, index directives, article content, internal links, language alternates, responsive rendering, No-JS and read-only CTA navigation. No actual inquiry/payment sent.",
+  "articles": [
+    {
+      "domain": "www.fugiaexpress.com",
+      "url": "https://www.fugiaexpress.com/insights/cargo-change-after-quote/",
+      "language": "zh-CN",
+      "title": "货物资料变更后，怎样重新确认运费报价",
+      "h1": "货物资料变更后，怎样重新确认运费报价",
+      "description": "箱数、包装、货物属性或目的地改变后，用一份变更清单核对报价适用范围、操作安排与待确认费用，避免沿用旧条件。",
+      "changeType": "new_article",
+      "reviewMode": "automated",
+      "status": "draft_content_checked_final_html_pending",
+      "fragment": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\drafts\\www.fugiaexpress.com_insights_cargo-change-after-quote.html",
+      "sourceFile": "E:\\CodexWork\\weekly-seo-20261211\\www.fugiaexpress.com\\insights\\index.html",
+      "sourceAnchor": "New static article; copy current insight layout, register hub/sitemap and reciprocal en alternate",
+      "sources": [
+        {
+          "url": "https://www.fugiaexpress.com/services.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_services.html.html",
+          "sha256": "467fce5a4a7af871aba87fb5b028283621ae6e54e215edd7716c09cdad382aa7",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        },
+        {
+          "url": "https://www.fugiaexpress.com/contact.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_contact.html.html",
+          "sha256": "46c5f9c6d02f27a75030b9988aaf1ee44b909026353f1a565afa2f02560c0935",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        }
+      ],
+      "publicationInstructions": "Retain existing author/publisher and site design. New articles use actual publication date and Article/BlogPosting. Updates retain original datePublished and all existing modules, facts and media; update visible dateModified and schema only after substantive change. Add hub, sitemap and relevant product/contact links. All language counterparts must be reciprocal and self-canonical. Final build, mobile, links, business flow and production parity remain pending.",
+      "internalLinks": [
+        "/contact.html",
+        "/insights/mixed-carton-cbm-quote/",
+        "/insights/cargo-ready-cutoff-confirmation/",
+        "/services.html"
+      ],
+      "limitations": [
+        "No source modification or deployment performed by this research task.",
+        "Draft content checked; final rendered outputs not yet checked."
+      ],
+      "draftBodySha256": "307a565219f43c528726de6f422bc3ce913c15f5578945f37b62aafff4f6fc9e",
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T01:50:17.502546+00:00",
+      "canonical": "https://www.fugiaexpress.com/insights/cargo-change-after-quote/",
+      "robots": "",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "货物资料变更后，怎样重新确认运费报价",
+          "description": "箱数、包装、货物属性或目的地改变后，用一份变更清单核对报价适用范围、操作安排与待确认费用，避免沿用旧条件。",
+          "url": "https://www.fugiaexpress.com/insights/cargo-change-after-quote/",
+          "inLanguage": "zh-CN",
+          "author": {
+            "@type": "Organization",
+            "name": "Fugia Express",
+            "url": "https://www.fugiaexpress.com/about.html"
+          },
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": "https://www.fugiaexpress.com/insights/cargo-change-after-quote/"
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-cargo-change-after-quote.html",
+      "sha256": "6da74217998b1c4b494c40f1bdd32fc821daa374104171436ebab12009f10d63",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4811/insights/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/services.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/services.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-ready-cutoff-confirmation/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-ready-cutoff-confirmation/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/contact.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/contact.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/mixed-carton-cbm-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/mixed-carton-cbm-quote/"
+        }
+      ],
+      "alternates": [
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "language": "zh-CN"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/cargo-change-after-quote/",
+          "language": "en"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "language": "x-default"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "货物资料变更后，怎样重新确认运费报价"
+          ],
+          "bodyChars": 1292,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-cargo-change-after-quote-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "货物资料变更后，怎样重新确认运费报价"
+          ],
+          "bodyChars": 1228,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-cargo-change-after-quote-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4811/contact.html",
+            "status": 200,
+            "fields": 8,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "货物资料变更后，怎样重新确认运费报价"
+          ],
+          "bodyChars": 1228,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "domain": "www.fugiaexpress.com",
+      "url": "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/",
+      "language": "en",
+      "title": "Reconfirm a Freight Quote After Cargo Details Change",
+      "h1": "Reconfirm a Freight Quote After Cargo Details Change",
+      "description": "Record changes to packages, cargo, destination or timing, then reconfirm the quote scope and handling arrangements against one updated cargo list.",
+      "changeType": "new_article",
+      "reviewMode": "automated",
+      "status": "draft_content_checked_final_html_pending",
+      "fragment": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\drafts\\www.fugiaexpress.com_en_insights_cargo-change-after-quote.html",
+      "sourceFile": "E:\\CodexWork\\weekly-seo-20261211\\www.fugiaexpress.com\\en\\insights\\index.html",
+      "sourceAnchor": "",
+      "sources": [
+        {
+          "url": "https://www.fugiaexpress.com/en/services.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_en_services.html.html",
+          "sha256": "d3633c6b965c4f740f317b0ee8452f96c3c5ecdc4169c3f658577faaaeaf666c",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        },
+        {
+          "url": "https://www.fugiaexpress.com/en/contact.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_en_contact.html.html",
+          "sha256": "fb1d7222b96315ac26e947b9fae170a730ae6c53f58b04b831c3693c16e51cb5",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        }
+      ],
+      "publicationInstructions": "Retain existing author/publisher and site design. New articles use actual publication date and Article/BlogPosting. Updates retain original datePublished and all existing modules, facts and media; update visible dateModified and schema only after substantive change. Add hub, sitemap and relevant product/contact links. All language counterparts must be reciprocal and self-canonical. Final build, mobile, links, business flow and production parity remain pending.",
+      "internalLinks": [
+        "/en/contact.html",
+        "/en/insights/mixed-carton-cbm-quote/",
+        "/en/insights/cargo-ready-cutoff-confirmation/",
+        "/en/services.html"
+      ],
+      "limitations": [
+        "No source modification or deployment performed by this research task.",
+        "Draft content checked; final rendered outputs not yet checked."
+      ],
+      "draftBodySha256": "c47375f42acb98a5e91868a53485b22ae0e3916667535d72d073e32ed4c96193",
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T01:50:20.061478+00:00",
+      "canonical": "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/",
+      "robots": "",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Reconfirm a Freight Quote After Cargo Details Change",
+          "description": "Record changes to packages, cargo, destination or timing, then reconfirm the quote scope and handling arrangements against one updated cargo list.",
+          "url": "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/",
+          "inLanguage": "en",
+          "author": {
+            "@type": "Organization",
+            "name": "Fugia Express",
+            "url": "https://www.fugiaexpress.com/en/about.html"
+          },
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/"
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-cargo-change-after-quote.html",
+      "sha256": "af5833eec896e32960b30c9277cfbbe6166178dfd7ff556b6679d949ff5e16f2",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4811/en/contact.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/contact.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/mixed-carton-cbm-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/mixed-carton-cbm-quote/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/services.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/services.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/cargo-ready-cutoff-confirmation/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/cargo-ready-cutoff-confirmation/"
+        }
+      ],
+      "alternates": [
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "language": "zh-CN"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/cargo-change-after-quote/",
+          "language": "en"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-change-after-quote/",
+          "language": "x-default"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "Reconfirm a Freight Quote After Cargo Details Change"
+          ],
+          "bodyChars": 3647,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-cargo-change-after-quote-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "Reconfirm a Freight Quote After Cargo Details Change"
+          ],
+          "bodyChars": 3528,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-cargo-change-after-quote-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4811/en/contact.html",
+            "status": 200,
+            "fields": 8,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "Reconfirm a Freight Quote After Cargo Details Change"
+          ],
+          "bodyChars": 3528,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "domain": "www.fugiaexpress.com",
+      "url": "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/",
+      "language": "zh-CN",
+      "title": "多供应商集货：送仓前怎样确认收货交接信息",
+      "h1": "多供应商集货：送仓前怎样确认收货交接信息",
+      "description": "把收货地址、联系人、到仓安排、箱唛和货物清单放在同一版本，区分供应商已发货、已到仓与已核对三个状态。",
+      "changeType": "new_article",
+      "reviewMode": "automated",
+      "status": "draft_content_checked_final_html_pending",
+      "fragment": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\drafts\\www.fugiaexpress.com_insights_consolidation-receiving-handoff.html",
+      "sourceFile": "E:\\CodexWork\\weekly-seo-20261211\\www.fugiaexpress.com\\insights\\index.html",
+      "sourceAnchor": "",
+      "sources": [
+        {
+          "url": "https://www.fugiaexpress.com/services.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_services.html.html",
+          "sha256": "467fce5a4a7af871aba87fb5b028283621ae6e54e215edd7716c09cdad382aa7",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        },
+        {
+          "url": "https://www.fugiaexpress.com/contact.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_contact.html.html",
+          "sha256": "46c5f9c6d02f27a75030b9988aaf1ee44b909026353f1a565afa2f02560c0935",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        }
+      ],
+      "publicationInstructions": "Retain existing author/publisher and site design. New articles use actual publication date and Article/BlogPosting. Updates retain original datePublished and all existing modules, facts and media; update visible dateModified and schema only after substantive change. Add hub, sitemap and relevant product/contact links. All language counterparts must be reciprocal and self-canonical. Final build, mobile, links, business flow and production parity remain pending.",
+      "internalLinks": [
+        "/insights/cargo-ready-cutoff-confirmation/",
+        "/contact.html",
+        "/services.html"
+      ],
+      "limitations": [
+        "No source modification or deployment performed by this research task.",
+        "Draft content checked; final rendered outputs not yet checked."
+      ],
+      "draftBodySha256": "289b4bf53345e77d56563303ccde4e288b7f0f1b0ae9e2a9fe220a85c583860a",
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T01:50:22.697022+00:00",
+      "canonical": "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/",
+      "robots": "",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "多供应商集货：送仓前怎样确认收货交接信息",
+          "description": "把收货地址、联系人、到仓安排、箱唛和货物清单放在同一版本，区分供应商已发货、已到仓与已核对三个状态。",
+          "url": "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/",
+          "inLanguage": "zh-CN",
+          "author": {
+            "@type": "Organization",
+            "name": "Fugia Express",
+            "url": "https://www.fugiaexpress.com/about.html"
+          },
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/"
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-consolidation-receiving-handoff.html",
+      "sha256": "d336c50eb434ae8355a0af14903e34daeb6545d20deb641cea6af9c40a0da871",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4811/contact.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/contact.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/services.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/services.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/cargo-ready-cutoff-confirmation/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/cargo-ready-cutoff-confirmation/"
+        }
+      ],
+      "alternates": [
+        {
+          "url": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "language": "zh-CN"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/consolidation-receiving-handoff/",
+          "language": "en"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "language": "x-default"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "多供应商集货：送仓前怎样确认收货交接信息"
+          ],
+          "bodyChars": 1225,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-consolidation-receiving-handoff-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "多供应商集货：送仓前怎样确认收货交接信息"
+          ],
+          "bodyChars": 1161,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-insights-consolidation-receiving-handoff-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4811/contact.html",
+            "status": 200,
+            "fields": 8,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "多供应商集货：送仓前怎样确认收货交接信息"
+          ],
+          "bodyChars": 1161,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "domain": "www.fugiaexpress.com",
+      "url": "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/",
+      "language": "en",
+      "title": "Confirm the Receiving Handoff for Supplier Consolidation",
+      "h1": "Confirm the Receiving Handoff for Supplier Consolidation",
+      "description": "Keep the receiving address, contact, arrival plan, carton marks and cargo list on one revision. Separate dispatched, received and checked shipment states.",
+      "changeType": "new_article",
+      "reviewMode": "automated",
+      "status": "draft_content_checked_final_html_pending",
+      "fragment": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\drafts\\www.fugiaexpress.com_en_insights_consolidation-receiving-handoff.html",
+      "sourceFile": "E:\\CodexWork\\weekly-seo-20261211\\www.fugiaexpress.com\\en\\insights\\index.html",
+      "sourceAnchor": "",
+      "sources": [
+        {
+          "url": "https://www.fugiaexpress.com/en/services.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_en_services.html.html",
+          "sha256": "d3633c6b965c4f740f317b0ee8452f96c3c5ecdc4169c3f658577faaaeaf666c",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        },
+        {
+          "url": "https://www.fugiaexpress.com/en/contact.html",
+          "snapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\snapshots\\www.fugiaexpress.com_en_contact.html.html",
+          "sha256": "fb1d7222b96315ac26e947b9fae170a730ae6c53f58b04b831c3693c16e51cb5",
+          "supports": "Existing product/service facts and limits; proposed checks are editorial procurement guidance, not independent tests or confirmed commercial terms."
+        }
+      ],
+      "publicationInstructions": "Retain existing author/publisher and site design. New articles use actual publication date and Article/BlogPosting. Updates retain original datePublished and all existing modules, facts and media; update visible dateModified and schema only after substantive change. Add hub, sitemap and relevant product/contact links. All language counterparts must be reciprocal and self-canonical. Final build, mobile, links, business flow and production parity remain pending.",
+      "internalLinks": [
+        "/en/insights/cargo-ready-cutoff-confirmation/",
+        "/en/contact.html",
+        "/en/services.html"
+      ],
+      "limitations": [
+        "No source modification or deployment performed by this research task.",
+        "Draft content checked; final rendered outputs not yet checked."
+      ],
+      "draftBodySha256": "a69347f044aba51a374d7830a8294317f410dbbcb17c0217a556f262b21f5aeb",
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T01:50:25.191977+00:00",
+      "canonical": "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/",
+      "robots": "",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Confirm the Receiving Handoff for Supplier Consolidation",
+          "description": "Keep the receiving address, contact, arrival plan, carton marks and cargo list on one revision. Separate dispatched, received and checked shipment states.",
+          "url": "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/",
+          "inLanguage": "en",
+          "author": {
+            "@type": "Organization",
+            "name": "Fugia Express",
+            "url": "https://www.fugiaexpress.com/en/about.html"
+          },
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/"
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-consolidation-receiving-handoff.html",
+      "sha256": "4ab22cd1b3d65807badfd472ac3e917e557f9f1aa48e0ce41876e7ef6a6d43f4",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4811/en/insights/cargo-ready-cutoff-confirmation/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/cargo-ready-cutoff-confirmation/"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/services.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/services.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/contact.html",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/contact.html"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/"
+        }
+      ],
+      "alternates": [
+        {
+          "url": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "language": "zh-CN"
+        },
+        {
+          "url": "http://127.0.0.1:4811/en/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/en/insights/consolidation-receiving-handoff/",
+          "language": "en"
+        },
+        {
+          "url": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4811/insights/consolidation-receiving-handoff/",
+          "language": "x-default"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "Confirm the Receiving Handoff for Supplier Consolidation"
+          ],
+          "bodyChars": 3486,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-consolidation-receiving-handoff-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "Confirm the Receiving Handoff for Supplier Consolidation"
+          ],
+          "bodyChars": 3367,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\second-verification\\www.fugiaexpress.com-en-insights-consolidation-receiving-handoff-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4811/en/contact.html",
+            "status": 200,
+            "fields": 8,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "Confirm the Receiving Handoff for Supplier Consolidation"
+          ],
+          "bodyChars": 3367,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
