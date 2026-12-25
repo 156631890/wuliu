@@ -1,0 +1,88 @@
+{
+  "reviewMode": "automated",
+  "publicationAuthority": "User standing authorization for all confirmed owned sites; automated review and publication. No human approval is represented.",
+  "articleReviewEvidence": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-25\\content-b.json",
+  "preRelease": {
+    "domain": "www.fugiaexpress.com",
+    "id": "dpl_HUZB2CTDDdrVCn1rrjFmwNhmDBeg",
+    "sha": "abb9427276db26f92da627cfd9a1f9af4d9446cf",
+    "time": "2026-12-25T01:19:09.831584+00:00"
+  },
+  "finalPageChecks": "Final HTML, metadata, schema, index directives, article content, internal links, language alternates, responsive rendering, No-JS and read-only CTA navigation. No actual inquiry/payment sent.",
+  "articles": [
+    {
+      "url": "https://www.fugiaexpress.com/insights/cargo-change-after-quote/",
+      "title": "货物资料变更后，怎样重新确认运费报价",
+      "newSection": "拆成两批发，怎样核对没有重复计费",
+      "description": "箱数、包装、货物属性或目的地改变后，用一份变更清单核对报价适用范围、操作安排与待确认费用，避免沿用旧条件。",
+      "sources": [
+        "https://www.fugiaexpress.com/insights/cargo-change-after-quote/",
+        "https://www.fugiaexpress.com/insights/",
+        "https://www.fugiaexpress.com/contact.html",
+        "https://www.fugiaexpress.com/insights/mixed-carton-cbm-quote/",
+        "https://www.fugiaexpress.com/insights/cargo-ready-cutoff-confirmation/",
+        "https://www.fugiaexpress.com/services.html"
+      ],
+      "basis": "Existing guide and linked product or service records. Added decision steps and illustrative calculations use explicit assumptions. No supplier commitment, performance claim or measured result inferred.",
+      "checkedAt": "2026-12-25T01:18:08.008479+00:00",
+      "sha256": "9a3f7c4258868e35fe14640e4d54c480cac9de9a2024a6766a3818121da0c526",
+      "reviewMode": "automated",
+      "errors": []
+    },
+    {
+      "url": "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/",
+      "title": "多供应商集货：送仓前怎样确认收货交接信息",
+      "newSection": "两家供应商都从第 1 箱开始编号怎么办",
+      "description": "把收货地址、联系人、到仓安排、箱唛和货物清单放在同一版本，区分供应商已发货、已到仓与已核对三个状态。",
+      "sources": [
+        "https://www.fugiaexpress.com/insights/consolidation-receiving-handoff/",
+        "https://www.fugiaexpress.com/insights/",
+        "https://www.fugiaexpress.com/insights/cargo-ready-cutoff-confirmation/",
+        "https://www.fugiaexpress.com/contact.html",
+        "https://www.fugiaexpress.com/services.html"
+      ],
+      "basis": "Existing guide and linked product or service records. Added decision steps and illustrative calculations use explicit assumptions. No supplier commitment, performance claim or measured result inferred.",
+      "checkedAt": "2026-12-25T01:18:09.281918+00:00",
+      "sha256": "05d187f4635c3c989441593152fb9e6b570f49fd396d5233be2a07dc8ac61dfb",
+      "reviewMode": "automated",
+      "errors": []
+    },
+    {
+      "url": "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/",
+      "title": "Reconfirm a Freight Quote After Cargo Details Change",
+      "newSection": "Reconcile the fees when one pickup becomes two",
+      "description": "Record changes to packages, cargo, destination or timing, then reconfirm the quote scope and handling arrangements against one updated cargo list.",
+      "sources": [
+        "https://www.fugiaexpress.com/en/insights/cargo-change-after-quote/",
+        "https://www.fugiaexpress.com/en/insights/",
+        "https://www.fugiaexpress.com/en/contact.html",
+        "https://www.fugiaexpress.com/en/insights/mixed-carton-cbm-quote/",
+        "https://www.fugiaexpress.com/en/insights/cargo-ready-cutoff-confirmation/",
+        "https://www.fugiaexpress.com/en/services.html"
+      ],
+      "basis": "Existing guide and linked product or service records. Added decision steps and illustrative calculations use explicit assumptions. No supplier commitment, performance claim or measured result inferred.",
+      "checkedAt": "2026-12-25T01:18:10.612991+00:00",
+      "sha256": "7ccd4731deeceac41cf06d2425ab1f6977c1e04fa3f814d891c649b7b43beeb7",
+      "reviewMode": "automated",
+      "errors": []
+    },
+    {
+      "url": "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/",
+      "title": "Confirm the Receiving Handoff for Supplier Consolidation",
+      "newSection": "Distinguish two cartons both marked number one",
+      "description": "Keep the receiving address, contact, arrival plan, carton marks and cargo list on one revision. Separate dispatched, received and checked shipment states.",
+      "sources": [
+        "https://www.fugiaexpress.com/en/insights/consolidation-receiving-handoff/",
+        "https://www.fugiaexpress.com/en/insights/",
+        "https://www.fugiaexpress.com/en/insights/cargo-ready-cutoff-confirmation/",
+        "https://www.fugiaexpress.com/en/contact.html",
+        "https://www.fugiaexpress.com/en/services.html"
+      ],
+      "basis": "Existing guide and linked product or service records. Added decision steps and illustrative calculations use explicit assumptions. No supplier commitment, performance claim or measured result inferred.",
+      "checkedAt": "2026-12-25T01:18:11.951680+00:00",
+      "sha256": "fbdadf56daa3cfbb761b624ae81cb304a5f3f9f17e72208b4b235845fb7e6eda",
+      "reviewMode": "automated",
+      "errors": []
+    }
+  ]
+}
